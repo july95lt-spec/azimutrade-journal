@@ -3,8 +3,8 @@
     "initial_balance": 972.55,
     "events": {},
     "mt5_balance": 744.85,
-    "mt5_equity": 745.04,
-    "last_sync": "2026-12-01T22:47:15.712989"
+    "mt5_equity": 745.09,
+    "last_sync": "2026-12-01T22:50:30.419507"
   },
   "Axi_Live": {
     "initial_balance": 624.56,
@@ -13,7 +13,7 @@
     },
     "mt5_balance": 601.15,
     "mt5_equity": 601.15,
-    "last_sync": "2026-12-01T22:47:15.712989"
+    "last_sync": "2026-12-01T22:50:30.419507"
   },
   "IF_Pro_5K": {
     "initial_balance": 5000.0,
@@ -25,7 +25,7 @@
     "hard_stop_limit": 4500.0,
     "scaling_target": 5500.0,
     "profit_split": 0.8,
-    "last_sync": "2026-12-01T22:47:15.712989"
+    "last_sync": "2026-12-01T22:50:30.419507"
   },
   "ADN_10x": {
     "login": 30152,
@@ -34,7 +34,7 @@
     "hard_stop_limit": 18037.0,
     "live_balance": 18639.14,
     "live_equity": 18639.14,
-    "last_sync": "2026-12-01T22:47:15.712989",
+    "last_sync": "2026-12-01T22:50:30.419507",
     "historical_trades_count": 83,
     "web_trades_count": 20,
     "trades_count": 103
@@ -44,6 +44,6 @@
     "events": {},
     "mt5_balance": 115.77,
     "mt5_equity": 115.77,
-    "last_sync": "2026-12-01T22:47:15.712989"
+    "last_sync": "2026-12-01T22:50:30.419507"
   }
 }
