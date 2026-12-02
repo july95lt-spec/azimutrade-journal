@@ -3,10 +3,10 @@
   "online": true,
   "pid": 11912,
   "machine": "MT5-EXECUTOR",
-  "pulse_count": 9583,
-  "timestamp": 1796186544.7925944,
-  "utc_iso": "2026-12-02T04:42:24.792594+00:00",
-  "iso_time": "2026-12-01T23:42:24.792594",
+  "pulse_count": 9590,
+  "timestamp": 1796186714.8665345,
+  "utc_iso": "2026-12-02T04:45:14.867110+00:00",
+  "iso_time": "2026-12-01T23:45:14.867110",
   "masters_count": 1,
   "slaves_count": 4,
   "slaves": [
@@ -16,10 +16,10 @@
     "slave_ifpro"
   ],
   "balances": {
-    "master_darwinex": 744.85,
-    "slave_axi": 601.15,
-    "slave_ecm": 115.77,
-    "slave_ifpro": 5131.61,
+    "master_darwinex": 739.54,
+    "slave_axi": 593.43,
+    "slave_ecm": 114.47,
+    "slave_ifpro": 5095.25,
     "slave_adn": 18639.14
   },
   "slaves_config": {
@@ -32,7 +32,7 @@
       "max_lot": 10.0,
       "news_filter_enabled": false,
       "tp_shield_enabled": false,
-      "balance": 601.15,
+      "balance": 593.43,
       "mode_label": "Proporcional (2.0x)",
       "base_label": "Ratio Balance vs Master"
     },
@@ -45,7 +45,7 @@
       "max_lot": 10.0,
       "news_filter_enabled": false,
       "tp_shield_enabled": false,
-      "balance": 115.77,
+      "balance": 114.47,
       "mode_label": "Proporcional (2.0x)",
       "base_label": "Ratio Balance vs Master"
     },
@@ -71,7 +71,7 @@
       "max_lot": 10.0,
       "news_filter_enabled": true,
       "tp_shield_enabled": true,
-      "balance": 5131.61,
+      "balance": 5095.25,
       "mode_label": "Riesgo Fijo (0.75%)",
       "base_label": "Saldo Inicial Propia Cuenta"
     }
