@@ -2,11 +2,11 @@
   "account_info": {
     "login": 8119382,
     "server": "IFPro-Trade",
-    "balance": 5096.1,
-    "equity": 5086.29,
+    "balance": 5087.18,
+    "equity": 5087.18,
     "margin": 0.0,
-    "free_margin": 5096.1,
-    "updated_at": "2026-12-04T14:29:37.419784"
+    "free_margin": 5087.18,
+    "updated_at": "2026-12-04T14:32:51.726123"
   },
   "trades": [
     {
@@ -386,6 +386,26 @@
       "neto": 0.85,
       "result": "WIN",
       "pips": 0.4,
+      "riesgo_pct": 0.75,
+      "riesgo_usd": 37.5
+    },
+    {
+      "id": "IF_36316581",
+      "ticket": 36316581,
+      "cuenta": "IF_Pro_5K",
+      "activo": "AUDCHF",
+      "direccion": "SELL",
+      "lotes": 0.19,
+      "precio_ap": 0.56066,
+      "precio_ci": 0.56106,
+      "fecha": "2026-12-04",
+      "hora": "10:00",
+      "hora_ap": "2026-12-04 15:00:00",
+      "hora_ci": "2026-12-04 19:30:00",
+      "sesion": "NY",
+      "neto": -8.92,
+      "result": "LOSS",
+      "pips": -4.0,
       "riesgo_pct": 0.75,
       "riesgo_usd": 37.5
     }
