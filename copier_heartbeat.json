@@ -1,12 +1,12 @@
 {
   "status": "online",
   "online": true,
-  "pid": 11912,
+  "pid": 12772,
   "machine": "MT5-EXECUTOR",
-  "pulse_count": 16870,
-  "timestamp": 1796480449.0668123,
-  "utc_iso": "2026-12-05T14:20:49.066812+00:00",
-  "iso_time": "2026-12-05T09:20:49.066812",
+  "pulse_count": 4,
+  "timestamp": 1796480627.7038434,
+  "utc_iso": "2026-12-05T14:23:47.703843+00:00",
+  "iso_time": "2026-12-05T09:23:47.703843",
   "masters_count": 1,
   "slaves_count": 4,
   "slaves": [
@@ -60,7 +60,9 @@
       "tp_shield_enabled": false,
       "balance": 18639.14,
       "mode_label": "Riesgo Fijo (0.75%)",
-      "base_label": "Balance Propia Cuenta"
+      "base_label": "Balance Propia Cuenta",
+      "quote_feed_stale": true,
+      "quote_feed_last_tick_utc": "2026-12-03T15:27:36"
     },
     "slave_ifpro": {
       "login": 8119382,
