@@ -6,7 +6,7 @@
     "equity": 5039.89,
     "margin": 0.0,
     "free_margin": 5039.89,
-    "updated_at": "2026-12-11T15:51:59.991274"
+    "updated_at": "2026-12-11T15:55:13.746982"
   },
   "trades": [
     {
@@ -27,7 +27,9 @@
       "result": "LOSS",
       "pips": -9.0,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_35684895",
@@ -47,7 +49,9 @@
       "result": "LOSS",
       "pips": -7.8,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_35687953",
@@ -67,7 +71,9 @@
       "result": "LOSS",
       "pips": -0.1,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_35738645",
@@ -87,7 +93,9 @@
       "result": "WIN",
       "pips": 21.0,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_35753661",
@@ -107,7 +115,9 @@
       "result": "WIN",
       "pips": 23.7,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_35868521",
@@ -127,7 +137,9 @@
       "result": "WIN",
       "pips": 31.4,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_35869240",
@@ -147,7 +159,9 @@
       "result": "WIN",
       "pips": 0.3,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_35886142",
@@ -167,7 +181,9 @@
       "result": "WIN",
       "pips": 41.4,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_35958791",
@@ -187,7 +203,9 @@
       "result": "LOSS",
       "pips": -7.6,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_35980493",
@@ -207,7 +225,9 @@
       "result": "LOSS",
       "pips": -4.7,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_35980651",
@@ -227,7 +247,9 @@
       "result": "WIN",
       "pips": 6.0,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_35993615",
@@ -247,7 +269,9 @@
       "result": "WIN",
       "pips": 31.2,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_36056314",
@@ -267,7 +291,9 @@
       "result": "LOSS",
       "pips": -17.1,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_36058971",
@@ -287,7 +313,9 @@
       "result": "LOSS",
       "pips": -17.1,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_36060760",
@@ -307,7 +335,9 @@
       "result": "LOSS",
       "pips": -6.3,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_36075992",
@@ -327,7 +357,9 @@
       "result": "LOSS",
       "pips": -5.8,
       "riesgo_pct": 1.5,
-      "riesgo_usd": 75.0
+      "riesgo_usd": 75.0,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_36162875",
@@ -347,7 +379,9 @@
       "result": "LOSS",
       "pips": -0.4,
       "riesgo_pct": 0.75,
-      "riesgo_usd": 37.5
+      "riesgo_usd": 37.5,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_36258473",
@@ -367,7 +401,9 @@
       "result": "LOSS",
       "pips": -11.0,
       "riesgo_pct": 0.75,
-      "riesgo_usd": 37.5
+      "riesgo_usd": 37.5,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_36315114",
@@ -387,7 +423,9 @@
       "result": "WIN",
       "pips": 0.4,
       "riesgo_pct": 0.75,
-      "riesgo_usd": 37.5
+      "riesgo_usd": 37.5,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_36316581",
@@ -407,7 +445,9 @@
       "result": "LOSS",
       "pips": -4.0,
       "riesgo_pct": 0.75,
-      "riesgo_usd": 37.5
+      "riesgo_usd": 37.5,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_36420458",
@@ -427,7 +467,9 @@
       "result": "LOSS",
       "pips": -68.0,
       "riesgo_pct": 0.75,
-      "riesgo_usd": 37.5
+      "riesgo_usd": 37.5,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     },
     {
       "id": "IF_36421620",
@@ -447,7 +489,9 @@
       "result": "LOSS",
       "pips": -182.0,
       "riesgo_pct": 0.75,
-      "riesgo_usd": 37.5
+      "riesgo_usd": 37.5,
+      "balance_snap": 5039.89,
+      "equity_snap": 5039.89
     }
   ]
 }
