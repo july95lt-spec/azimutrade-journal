@@ -1,12 +1,12 @@
 {
   "status": "online",
   "online": true,
-  "pid": 6004,
+  "pid": 8716,
   "machine": "MT5-EXECUTOR",
-  "pulse_count": 267,
-  "timestamp": 1796867778.279131,
-  "utc_iso": "2026-12-10T01:56:18.279130+00:00",
-  "iso_time": "2026-12-09T20:56:18.279130",
+  "pulse_count": 9,
+  "timestamp": 1797008441.4539278,
+  "utc_iso": "2026-12-11T17:00:41.453927+00:00",
+  "iso_time": "2026-12-11T12:00:41.453927",
   "masters_count": 1,
   "slaves_count": 4,
   "slaves": [
@@ -16,11 +16,11 @@
     "slave_ifpro"
   ],
   "balances": {
-    "master_darwinex": 737.74,
-    "slave_axi": 591.51,
-    "slave_ifpro": 5087.18,
-    "slave_adn": 18639.14,
-    "slave_ecm": 113.91
+    "master_darwinex": 728.6,
+    "slave_ecm": 88.87,
+    "slave_axi": 579.11,
+    "slave_ifpro": 5039.89,
+    "slave_adn": 18639.14
   },
   "slaves_config": {
     "slave_axi": {
@@ -30,9 +30,10 @@
       "risk_value": 2.0,
       "fixed_balance": 0.0,
       "max_lot": 10.0,
+      "max_risk_pct": 0.0,
       "news_filter_enabled": false,
       "tp_shield_enabled": false,
-      "balance": 591.51,
+      "balance": 579.11,
       "mode_label": "Proporcional (2.0x)",
       "base_label": "Ratio Balance vs Master"
     },
@@ -43,9 +44,10 @@
       "risk_value": 2.0,
       "fixed_balance": 0.0,
       "max_lot": 10.0,
+      "max_risk_pct": 5.0,
       "news_filter_enabled": false,
       "tp_shield_enabled": false,
-      "balance": 113.91,
+      "balance": 88.87,
       "mode_label": "Proporcional (2.0x)",
       "base_label": "Ratio Balance vs Master"
     },
@@ -56,6 +58,7 @@
       "risk_value": 0.75,
       "fixed_balance": 0.0,
       "max_lot": 10.0,
+      "max_risk_pct": 0.0,
       "news_filter_enabled": false,
       "tp_shield_enabled": false,
       "balance": 18639.14,
@@ -68,13 +71,14 @@
       "login": 8119382,
       "server": "IFPro-Trade",
       "risk_mode": "fixed_risk",
-      "risk_value": 0.75,
+      "risk_value": 2.0,
       "fixed_balance": 5000.0,
       "max_lot": 10.0,
+      "max_risk_pct": 0.0,
       "news_filter_enabled": true,
       "tp_shield_enabled": true,
-      "balance": 5087.18,
-      "mode_label": "Riesgo Fijo (0.75%)",
+      "balance": 5039.89,
+      "mode_label": "Riesgo Fijo (2.00%)",
       "base_label": "Saldo Inicial Propia Cuenta"
     }
   },
