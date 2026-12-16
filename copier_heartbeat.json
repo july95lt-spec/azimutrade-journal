@@ -1,12 +1,12 @@
 {
   "status": "online",
   "online": true,
-  "pid": 8852,
+  "pid": 3896,
   "machine": "MT5-EXECUTOR",
-  "pulse_count": 10755,
-  "timestamp": 1797444105.8621962,
-  "utc_iso": "2026-12-16T18:01:45.862196+00:00",
-  "iso_time": "2026-12-16T13:01:45.862196",
+  "pulse_count": 6,
+  "timestamp": 1797444309.5240624,
+  "utc_iso": "2026-12-16T18:05:09.524062+00:00",
+  "iso_time": "2026-12-16T13:05:09.524062",
   "masters_count": 1,
   "slaves_count": 4,
   "slaves": [
@@ -17,9 +17,9 @@
   ],
   "balances": {
     "master_darwinex": 728.6,
-    "slave_axi": 579.11,
     "slave_ecm": 88.87,
     "slave_ifpro": 5039.89,
+    "slave_axi": 579.11,
     "slave_adn": 18639.14
   },
   "slaves_config": {
@@ -75,7 +75,15 @@
       "tp_shield_enabled": true,
       "balance": 5039.89,
       "mode_label": "Riesgo Fijo (2.00%)",
-      "base_label": "Saldo Inicial Propia Cuenta"
+      "base_label": "Saldo Inicial Propia Cuenta",
+      "weekend_shield": {
+        "enabled": true,
+        "timezone": "America/New_York",
+        "block_new_opens_friday": "16:30",
+        "force_close_friday": "16:45",
+        "reopen_sunday": "17:05",
+        "cancel_pending_orders": true
+      }
     }
   },
   "version": "1.1.0"
