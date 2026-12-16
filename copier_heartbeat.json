@@ -1,12 +1,12 @@
 {
-  "status": "online",
-  "online": true,
+  "status": "offline",
+  "online": false,
   "pid": 3896,
   "machine": "MT5-EXECUTOR",
-  "pulse_count": 64,
-  "timestamp": 1797446655.537419,
-  "utc_iso": "2026-12-16T18:44:15.537418+00:00",
-  "iso_time": "2026-12-16T13:44:15.537418",
+  "pulse_count": 71,
+  "timestamp": 1797446881.0402386,
+  "utc_iso": "2026-12-16T18:48:01.040238+00:00",
+  "iso_time": "2026-12-16T13:48:01.040238",
   "masters_count": 1,
   "slaves_count": 4,
   "slaves": [
