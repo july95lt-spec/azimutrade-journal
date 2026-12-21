@@ -1,12 +1,12 @@
 {
   "status": "online",
   "online": true,
-  "pid": 328,
+  "pid": 10728,
   "machine": "MT5-EXECUTOR",
-  "pulse_count": 10322,
-  "timestamp": 1797864976.8602529,
-  "utc_iso": "2026-12-21T14:56:16.880309+00:00",
-  "iso_time": "2026-12-21T09:56:16.880309",
+  "pulse_count": 7,
+  "timestamp": 1797865203.7882442,
+  "utc_iso": "2026-12-21T15:00:03.788244+00:00",
+  "iso_time": "2026-12-21T10:00:03.788244",
   "masters_count": 1,
   "slaves_count": 4,
   "slaves": [
@@ -17,9 +17,9 @@
   ],
   "balances": {
     "master_darwinex": 728.6,
+    "slave_axi": 579.11,
     "slave_ecm": 88.87,
     "slave_ifpro": 5039.89,
-    "slave_axi": 579.11,
     "slave_adn": 18639.14
   },
   "slaves_config": {
