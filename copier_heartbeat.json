@@ -3,10 +3,10 @@
   "online": true,
   "pid": 10728,
   "machine": "MT5-EXECUTOR",
-  "pulse_count": 2088,
-  "timestamp": 1797949508.2036133,
-  "utc_iso": "2026-12-22T14:25:08.203613+00:00",
-  "iso_time": "2026-12-22T09:25:08.203613",
+  "pulse_count": 2098,
+  "timestamp": 1797949714.0713084,
+  "utc_iso": "2026-12-22T14:28:34.071308+00:00",
+  "iso_time": "2026-12-22T09:28:34.071308",
   "masters_count": 1,
   "slaves_count": 4,
   "slaves": [
@@ -16,9 +16,9 @@
     "slave_ifpro"
   ],
   "balances": {
-    "master_darwinex": 728.6,
+    "master_darwinex": 728.58,
     "slave_axi": 579.11,
-    "slave_ecm": 88.87,
+    "slave_ecm": 88.84,
     "slave_ifpro": 5039.89,
     "slave_adn": 18639.14
   },
@@ -45,7 +45,7 @@
       "max_lot": 10.0,
       "news_filter_enabled": false,
       "tp_shield_enabled": false,
-      "balance": 88.87,
+      "balance": 88.84,
       "mode_label": "Proporcional (2.0x)",
       "base_label": "Ratio Balance vs Master"
     },
